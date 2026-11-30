@@ -73,8 +73,10 @@ public class OpenMeteoDemo {
             + "Precipitation probability is a chance, not an amount. Forecasts can change. "
             + "Keep the whole answer under 450 words.";
 
-    // Gson converts Java JSON objects into formatted text and back again.
+    // Gson converts Java JSON objects into formatted text and back again
     static final Gson JSON = new GsonBuilder().setPrettyPrinting().create();
+     
+
     // SECTION 3: main coordinates user input, AI coordinates, weather, and venues.
     public static void main(String[] args) {
         boolean weatherOnly = args.length == 1 && args[0].equals("--weather-only");
